@@ -8,6 +8,7 @@ The meter element dynamically creates a HTML meter object between the given \<di
 `DeclareStraightMeter(Name,DivId,NetworkKey,Orientation,Min,Max,Value,Good,Low,High,MeterStyleId,TextStyleId ,CustomText)`
 
 ## Arguments:
+A detailed explanation of the augments that should be passed when calling to the constructor.
 ### Name- (String)
 * The name used when registering the element in the Element Index - Must Be Unique!
 ### DivId- (String)
