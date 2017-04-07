@@ -6,3 +6,4 @@
 * [**Meter Element**](https://github.com/cboy116/js-robotUI/wiki/Meter-Element)
 
 # Misc
+* [**FAQ**](https://github.com/cboy116/js-robotUI/wiki/FAQ)
