@@ -14,5 +14,5 @@ A detailed explanation of the augments that should be passed when calling to the
 ### DivId- (String)
 * The Id of the \<div> Tag assigned to the element - Must Be Unique!
 ### NetworkKey- (string)
-* The network key that corresponds to the Element. Make sure this matches the key set on your robot code.
+* The network key that corresponds to the Element. Make sure this matches the key set in your robot code.
 
