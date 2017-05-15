@@ -39,3 +39,4 @@ A detailed explanation of the augments that should be passed when calling to the
 ***
 
 ## Styleing
+The Meter element has built in styleing for both 
