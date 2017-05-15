@@ -23,4 +23,16 @@ A detailed explanation of the augments that should be passed when calling to the
 * The Maximum Value possible for the meter. Must be greater than the Min
 ### Value - (int)
 * The starting value of the meter. This is the varibles updated by NetworkTables.
-### 
+### Good - (int)
+* Sets the Good color change varibles from the html <Meter> Tag. Look up the tag for proper usage.
+### Low- (int)
+* Sets the Low color change varibles from the html <Meter> Tag. Look up the tag for proper usage.
+### High - (int)
+* Sets the High color change varibles from the html <Meter> Tag. Look up the tag for proper usage.
+### MeterStyleId - (string)
+* The Meter style id is the string of the id that refers to the <Meter> tag. Use this to acsess the styling.
+### TextStyleId - (string)
+* The Text style id that refers to the text below the meter.
+### CustomText - (string)'
+* The Custom Text that appears next to the value number.
+
