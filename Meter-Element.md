@@ -15,4 +15,12 @@ A detailed explanation of the augments that should be passed when calling to the
 * The Id of the \<div> Tag assigned to the element - Must Be Unique!
 ### NetworkKey- (string)
 * The network key that corresponds to the Element. Make sure this matches the key set in your robot code.
-
+### Orientation- (bool)
+* The Orientation of the meter element. True is verticle, False is horizontle.
+### Min - (int)
+* The Minimum Value possible for the meter. Must be less than the Max
+### Max - (int)
+* The Maximum Value possible for the meter. Must be greater than the Min
+### Value - (int)
+* The starting value of the meter. This is the varibles updated by NetworkTables.
+### 
