@@ -36,3 +36,6 @@ A detailed explanation of the augments that should be passed when calling to the
 ### CustomText - (string)'
 * The Custom Text that appears next to the value number.
 
+***
+
+##Styleing
